@@ -1,3 +1,9 @@
+<p align="center">
+  <img src="https://forkstwo.neocities.org/images/ANWTB%20HIGHER%20RESOLUTION.png" alt="Alt text" width="400">
+  <br>
+  <em>I SERIOUSLY CANT BELIEVE I MADE A COVER FOR THIS. WTF DUDE</em>
+</p>
+
 ### LISTEN TO HIS SONGS NOW AND TELL ME EVERYTHING
 
 - [Beatboy - Bravely (Try to Smile Again)](https://www.youtube.com/watch?v=Y_6NBfp3GvY&t=1s)
