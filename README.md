@@ -127,6 +127,4 @@ And yeah that was it. I miss my friend and I missed the lostwave watchers more t
 
 After confessing my goated friend began to make fun of me (not in a mean way, but like, making sure i never forgot the fanfic) and made a skin on pony town about BEATBOY and got people to say "Remember when he called you bboy obsessed"?????
 
-Now you can read the horribly made fanfic on the other file in the repository.
-
-https://github.com/ForksTwo/a-bravely-night-with-the-beatboy/blob/main/THE%20ACTUAL%20FANFIC.md
+Now you can read the horribly made fanfic on the other file in the repository, same name as the repo.
