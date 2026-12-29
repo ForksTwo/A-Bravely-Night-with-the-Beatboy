@@ -1,6 +1,6 @@
 ### LISTEN TO HIS SONGS NOW AND TELL ME EVERYTHING
 
-> "The thirst for Sven never died. It just got buried and grave robbed by ForksTwo." - Mr. Happy&Sad
+> "The thirst for Sven never died. It just got buried and grave robbed by ForksTwo."
 
 - [Beatboy - Bravely (Try to Smile Again)](https://www.youtube.com/watch?v=Y_6NBfp3GvY&t=1s)
 - [Beatboy - B.Boy Rap (Beatboy on the Stage)](https://www.youtube.com/watch?v=_9O4FpWrmoE&list=RD_9O4FpWrmoE&start_radio=1)
