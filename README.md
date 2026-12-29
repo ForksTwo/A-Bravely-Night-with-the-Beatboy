@@ -1,5 +1,3 @@
-# a-bravely-night-with-the-beatboy
-
 ### LISTEN TO HIS SONGS NOW AND TELL ME EVERYTHING
 
 > "The thirst for Sven never died. It just got buried and grave robbed by ForksTwo." - Mr. Happy&Sad 🕊️
