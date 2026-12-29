@@ -1,5 +1,13 @@
 # a-bravely-night-with-the-beatboy
 
+### LISTEN TO HIS SONGS NOW AND TELL ME EVERYTHING
+
+> "The thirst for Sven never died. It just got buried and grave robbed by ForksTwo." - Mr. Happy&Sad 🕊️
+
+- [Beatboy - Bravely (Try to Smile Again)](https://www.youtube.com/watch?v=Y_6NBfp3GvY&t=1s)
+- [Beatboy - B.Boy Rap (Beatboy on the Stage)](https://www.youtube.com/watch?v=_9O4FpWrmoE&list=RD_9O4FpWrmoE&start_radio=1)
+- [Beatboy - Girl](https://www.youtube.com/watch?v=I5nX21cDk4Q&list=RDI5nX21cDk4Q&start_radio=1)
+
 Context before you get me for the bad writing.
 
 In early 2025 I had 2-3 (allegedly?) distinctive group of watchers spying on me on pony town. Well I think it was two groups of watchers and then one stupid watcher possibly acting alone WHO TURNED OUT TO BE A FRIEND OF ONE OF MY CLOSEST BUT INACTIVE FRIEND. But one of the most dangerous group of watchers were from the lostwave community because I was also into lostwave and one day one of them found out about one of my most disturbing secrets.
