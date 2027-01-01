@@ -1,6 +1,10 @@
-### LISTEN TO HIS SONGS NOW AND TELL ME EVERYTHING
+> IF YOU ARE READING THIS PLEASE LISTEN TO HIS SONGS NOW AND TELL ME EVERYTHING.
+> 
+> If you guys want to know more about Beatboy, view our playlist that we made in 2024! It was originally made as a joke but now it has lots of videos and information about Sven Lõhmus.
+> 
+> https://www.youtube.com/playlist?list=PLfSnzNV3o8zAliu_CvgQI_IQKP7GnNV4g
 
-> "The thirst for Sven never died. It just got buried and grave robbed by ForksTwo."
+#### "The thirst for Sven never died. It just got buried and grave robbed by ForksTwo."
 
 - [Beatboy - Bravely (Try to Smile Again)](https://www.youtube.com/watch?v=Y_6NBfp3GvY&t=1s)
 - [Beatboy - B.Boy Rap (Beatboy on the Stage)](https://www.youtube.com/watch?v=_9O4FpWrmoE&list=RD_9O4FpWrmoE&start_radio=1)
@@ -23,11 +27,11 @@ IT WAS A FANFIC. THAT I KEPT TO MYSELF. But first, let's add some context before
 >
 > Because the song was going viral, Oskar became aware of it and posted a [longer snippet](https://www.youtube.com/watch?v=WVLCwrz5d20) of the song to YouTube under the name Johhaidii.
 > 
-> But on February 2024, it was finally identified by lostwave users as "Bravely" by Estonian synthpop duo Beatboy. (Sven and Sulev Lohmus)
+> But on February 2024, it was finally identified by lostwave users as "Bravely" by Estonian synthpop duo Beatboy. (Sven and Sulev Lõhmus)
 >
-> After finding out about the artist, users began to know more about Beatboy, especially Sven Lohmus, because he was the same man who wrote Rockefeller Street (the viral nightcore song) and many other Eurovision songs for Estonia. 
+> After finding out about the artist, users began to know more about Beatboy, especially Sven Lõhmus, because he was the same man who wrote Rockefeller Street (the viral nightcore song) and many other Eurovision songs for Estonia. 
 
-When Bravely was found, users used an image of a younger Sven Lohmus in the early 90s with him singing into a microphone, which was found on his Facebook. He captioned that it was the Beatboy era, which was why users used the iconic black and white image for any revision of Bravely.
+When Bravely was found, users used an image of a younger Sven Lõhmus in the early 90s with him singing into a microphone, which was found on his Facebook. He captioned that it was the Beatboy era, which was why users used the iconic black and white image for any revision of Bravely.
 
 <p align="center">
   <img src="https://static.wikia.nocookie.net/lostwaves-finest/images/0/0d/Beatboy_1992.png?format=original" alt="Alt text" width="400">
